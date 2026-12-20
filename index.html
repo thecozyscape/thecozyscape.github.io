@@ -2,6 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shop the Reels</title>
+<meta property="og:title" content="Shop the Reels">
+<meta property="og:description" content="Products, prices and Amazon links from @the.cozyscape">
+<meta property="og:image" content="https://thecozyscape.github.io/img/balcony-day-night.jpg"><meta property="og:url" content="https://thecozyscape.github.io/">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="A shopping page for The Cozy Scape home decor Reels. Each Reel gets a section with its room photo and every product in it, with prices and a button to open the product on Amazon India. Warm oat and walnut colours, like a link-in-bio storefront.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
@@ -10,7 +14,10 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-header,section,footer{padding-inline:max(5vw,16px);max-width:1240px;margin-inline:auto}
+header,section,header .h a{color:inherit;text-decoration:none}
+.more{font:400 clamp(28px,4vw,40px)/1.05 'Caveat Brush',cursive;margin:0;padding:28px max(5vw,16px) 0;max-width:1240px;margin-inline:auto;border-top:1px solid var(--line)}
+.more+section{border-top:0}
+footer{padding-inline:max(5vw,16px);max-width:1240px;margin-inline:auto}
 header{padding-block:28px 8px}
 .h{font-weight:800;color:var(--wood);margin:0}
 h1{font:400 clamp(40px,7vw,64px)/1.05 'Caveat Brush',cursive;margin:6px 0 8px}
@@ -29,14 +36,17 @@ li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-item
 .b{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--btn);color:var(--btnink);font-weight:800;text-decoration:none}
 .b:focus-visible,.scroll a:focus-visible{outline:3px solid var(--wood);outline-offset:2px}
 .b.off{opacity:.5}
+header .h a{color:inherit;text-decoration:none}
+.more{font:400 clamp(28px,4vw,40px)/1.05 'Caveat Brush',cursive;margin:0;padding:28px max(5vw,16px) 0;max-width:1240px;margin-inline:auto;border-top:1px solid var(--line)}
+.more+section{border-top:0}
 footer{padding-block:24px 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:720px){section{grid-template-columns:1fr}section img{max-height:62vh}}
 </style></head><body>
-<header><p class="h">@the.cozyscape</p><h1>Shop the Reels</h1>
+<header><p class="h"><a href="/">@the.cozyscape</a></p><h1>Shop the Reels</h1>
 <p>Every product from my Reels, newest first. Tap a button to open it on Amazon.</p>
 <nav class="scroll" aria-label="Reels"><a href="#balcony-day-night">My balcony by day</a><a href="#cozy-desk-corner">Cozy desk corner</a></nav></header>
 <section class="reel first" id="balcony-day-night">
-<img src="img/balcony-day-night.jpg" alt="My balcony by day: the room from the Reel" width="720" height="1280">
+<img src="/img/balcony-day-night.jpg" alt="My balcony by day: the room from the Reel" width="720" height="1280">
 <div class="info"><h2>My balcony by day</h2>
 <p class="meta">5 products · everything for ₹2,850 · prices checked 20 Dec 2026</p>
 <ul><li><span class="n">Seat cushions, pack of 2</span>
@@ -50,7 +60,7 @@ footer{padding-block:24px 40px;color:var(--soft);font-size:14px;border-top:1px s
 <a class="b" href="https://www.amazon.in/dp/B09SV9HGD5?tag=thecozyscape-21" rel="sponsored noopener" target="_blank">View on Amazon</a></li><li><span class="n">Carved round side table</span>
 <span class="p">₹699</span>
 <a class="b" href="https://www.amazon.in/dp/B0HH73J34L?tag=thecozyscape-21" rel="sponsored noopener" target="_blank">View on Amazon</a></li></ul></div></section><section class="reel" id="cozy-desk-corner">
-<img src="img/cozy-desk-corner.jpg" alt="Cozy desk corner: the room from the Reel" width="720" height="1280" loading="lazy">
+<img src="/img/cozy-desk-corner.jpg" alt="Cozy desk corner: the room from the Reel" width="720" height="1280" loading="lazy">
 <div class="info"><h2>Cozy desk corner</h2>
 <p class="meta">6 products · everything for ₹4,232 · prices checked 20 Dec 2026</p>
 <ul><li><span class="n">Walnut wall-mounted folding desk</span>
